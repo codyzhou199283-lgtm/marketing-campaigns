@@ -1,0 +1,130 @@
+[
+  {
+    "id": "1",
+    "title": "iPhone 16 Pro Launch",
+    "brand": "Apple",
+    "type": "Product Launch",
+    "date": "2024-09-12",
+    "link": "https://apple.com/iphone-16"
+  },
+  {
+    "id": "2",
+    "title": "Think Big 2024",
+    "brand": "Acer",
+    "type": "Brand Campaign",
+    "date": "2024-08-22",
+    "link": "https://acer.com/think-big"
+  },
+  {
+    "id": "3",
+    "title": "ROG Gaming Summit",
+    "brand": "Asus",
+    "type": "Event",
+    "date": "2024-10-05",
+    "link": "https://asus.com/rog-summit"
+  },
+  {
+    "id": "4",
+    "title": "Prime Day 2024",
+    "brand": "Amazon",
+    "type": "Event",
+    "date": "2024-07-16",
+    "link": "https://amazon.com/prime-day"
+  },
+  {
+    "id": "5",
+    "title": "Pixel 9 Campaign",
+    "brand": "Google",
+    "type": "Product Launch",
+    "date": "2024-10-04",
+    "link": "https://store.google.com/pixel"
+  },
+  {
+    "id": "6",
+    "title": "XPS 16 Reveal",
+    "brand": "Dell",
+    "type": "Product Launch",
+    "date": "2024-11-01",
+    "link": "https://dell.com/xps"
+  },
+  {
+    "id": "7",
+    "title": "HP Spectre Refresh",
+    "brand": "HP",
+    "type": "Product Launch",
+    "date": "2024-09-18",
+    "link": "https://hp.com/spectre"
+  },
+  {
+    "id": "8",
+    "title": "Surface Laptop 6 Launch",
+    "brand": "Microsoft",
+    "type": "Product Launch",
+    "date": "2024-03-21",
+    "link": "https://microsoft.com/surface"
+  },
+  {
+    "id": "9",
+    "title": "Apple Vision Pro Experience",
+    "brand": "Apple",
+    "type": "Brand Campaign",
+    "date": "2024-02-02",
+    "link": "https://apple.com/vision-pro"
+  },
+  {
+    "id": "10",
+    "title": "Alexa Voice Campaign",
+    "brand": "Amazon",
+    "type": "Social",
+    "date": "2024-06-15",
+    "link": "https://amazon.com/alexa"
+  },
+  {
+    "id": "11",
+    "title": "Chrome Security Awareness",
+    "brand": "Google",
+    "type": "Social",
+    "date": "2024-05-20",
+    "link": "https://google.com/chrome"
+  },
+  {
+    "id": "12",
+    "title": "Dell Technologies World",
+    "brand": "Dell",
+    "type": "Event",
+    "date": "2024-05-06",
+    "link": "https://dell.com/tech-world"
+  },
+  {
+    "id": "13",
+    "title": "HP Reinvent",
+    "brand": "HP",
+    "type": "Event",
+    "date": "2024-10-08",
+    "link": "https://hp.com/reinvent"
+  },
+  {
+    "id": "14",
+    "title": "Build 2024 Conference",
+    "brand": "Microsoft",
+    "type": "Event",
+    "date": "2024-05-21",
+    "link": "https://microsoft.com/build"
+  },
+  {
+    "id": "15",
+    "title": "Predator Gaming Launch",
+    "brand": "Acer",
+    "type": "Product Launch",
+    "date": "2024-04-12",
+    "link": "https://acer.com/predator"
+  },
+  {
+    "id": "16",
+    "title": "ZenBook Creative Series",
+    "brand": "Asus",
+    "type": "Product Launch",
+    "date": "2024-08-01",
+    "link": "https://asus.com/zenbook"
+  }
+]
